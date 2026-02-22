@@ -1,16 +1,18 @@
-## Hi there 👋
+Overview
 
-<!--
-**jcoboss/jcoboss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend application built using React and TypeScript focused on scalable SaaS product delivery.
 
-Here are some ideas to get you started:
+Features
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• REST API integrations
+• Real-time workflows
+• Clean architecture approach
+
+Stack
+
+React · TypeScript · AWS · Docker
+
+Running locally
+
+npm install
+npm run dev
